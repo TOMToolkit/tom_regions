@@ -59,6 +59,7 @@ def boot_django() -> None:
         return
     settings.configure(
         DEBUG=False,
+        TARGET_TYPE='SIDEREAL',
         SECRET_KEY="tom-regions-test-only-do-not-use-in-prod",
         # tom_regions hard-requires PostgreSQL >= 14. The test DB is
         # ``test_<NAME>`` (Django prepends ``test_`` automatically).
